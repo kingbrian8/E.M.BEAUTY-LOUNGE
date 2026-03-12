@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E.M Beauty Lounge | Style. Elegance. Confidence.</title>
+  <meta name="description" content="E.M Beauty Lounge offers premium hair styling, haircuts, and beauty services in a stunning neon-themed atmosphere. Book your appointment today.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="assets/logo.jpg" alt="E.M Beauty Lounge" style="height: 50px; width: auto; display: block;">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="cta-button" style="padding: 10px 25px; font-size: 1rem;">Book Now</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1 class="reveal">E.M Beauty <span class="neon-text-cyan">Lounge</span></h1>
+      <p class="reveal" style="transition-delay: 0.2s;">Style. Elegance. Confidence.</p>
+      <div class="reveal" style="transition-delay: 0.4s;">
+        <a href="#services" class="cta-button">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience The Elite (Features) Section -->
+  <section id="features" class="features">
+    <div class="container reveal">
+      <div class="features-grid">
+        <div class="feature-text">
+          <h2 class="section-title" style="text-align: left; font-size: 2.8rem;">Experience <span class="neon-text-pink">The Elite</span></h2>
+          <p style="margin-bottom: 40px; color: var(--text-gray);">We redefine beauty through a lens of premium styling and modern aesthetics. Step into a world where your confidence is our craft.</p>
+          
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+            <div>
+              <h3>Premium Products</h3>
+              <p>We use only the finest, internationally acclaimed products for your skin and hair.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <div>
+              <h3>Master Stylists</h3>
+              <p>Our team consists of award-winning professionals with decades of combined experience.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h3>Private Sessions</h3>
+              <p>Enjoy a personalized experience in our exclusive, private treatment rooms.</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-image reveal" style="transition-delay: 0.3s;">
+          <img src="assets/gallery_hair_1.png" alt="High Fashion Hair" style="border-radius: 40px; box-shadow: 0 0 50px rgba(157, 0, 255, 0.3); border: 1px solid rgba(255,255,255,0.1);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title reveal">Unrivaled <span class="neon-text-pink">Artistry</span></h2>
+      <div class="services-grid" style="grid-template-columns: repeat(2, 1fr); max-width: 800px; margin: 0 auto;">
+        <!-- Service Card 1 -->
+        <div class="service-card glass-card reveal">
+          <i class="fa-solid fa-scissors"></i>
+          <h3>Hair Styling</h3>
+          <p>Transform your look with our professional styling services, ranging from elegant updos to modern waves.</p>
+          <img src="assets/service_hair_styling.png" alt="Hair Styling" style="margin-top: 30px; border-radius: 20px;">
+          <a href="#contact" class="cta-button" style="margin-top: 30px; display: inline-block; padding: 12px 30px; font-size: 0.9rem;">Book Now</a>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="service-card glass-card reveal" style="transition-delay: 0.2s;">
+          <i class="fa-solid fa-razor"></i>
+          <h3>Haircuts</h3>
+          <p>Precision cutting and shaping tailored to your unique style and personality by our master barbers.</p>
+          <img src="assets/service_haircuts.png" alt="Haircuts" style="margin-top: 30px; border-radius: 20px;">
+          <a href="#contact" class="cta-button" style="margin-top: 30px; display: inline-block; padding: 12px 30px; font-size: 0.9rem;">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title reveal">Visual <span class="neon-text-cyan">Inspiration</span></h2>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="assets/gallery_hair_1.png" alt="Neon Hairstyle 1">
+        </div>
+        <div class="gallery-item reveal" style="transition-delay: 0.1s;">
+          <img src="assets/service_hair_styling.png" alt="Salon Interior">
+        </div>
+        <div class="gallery-item reveal" style="transition-delay: 0.2s;">
+          <img src="assets/service_haircuts.png" alt="Modern Haircut">
+        </div>
+        <div class="gallery-item reveal" style="transition-delay: 0.3s;">
+          <img src="assets/service_beauty.png" alt="Beauty Treatment">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal">Whispers of <span class="neon-text-pink">Elegance</span></h2>
+      <div class="services-grid">
+        <div class="testimonial-card glass-card reveal">
+          <i class="fa-solid fa-quote-left"></i>
+          <p style="margin-bottom: 20px;">"The atmosphere is incredible. I've never felt more stylish and confident than after a session at E.M Beauty Lounge."</p>
+          <h4 class="neon-text-cyan">- Sarah Jenkins</h4>
+        </div>
+        <div class="testimonial-card glass-card reveal" style="transition-delay: 0.2s;">
+          <i class="fa-solid fa-quote-left"></i>
+          <p style="margin-bottom: 20px;">"The attention to detail is world-class. My hair color has never looked so vibrant and healthy."</p>
+          <h4 class="neon-text-pink">- Marcella V.</h4>
+        </div>
+        <div class="testimonial-card glass-card reveal" style="transition-delay: 0.4s;">
+          <i class="fa-solid fa-quote-left"></i>
+          <p style="margin-bottom: 20px;">"A truly premium experience. From the neon lights to the expert stylists, it's the best salon in the city."</p>
+          <h4 class="neon-text-cyan">- David R.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Booking Section -->
+  <section id="contact" style="padding: 100px 20px; position: relative;">
+    <div class="container reveal">
+      <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; background: rgba(10, 10, 10, 0.5); padding: 60px; border-radius: 40px; border: 1px solid var(--glass-border); backdrop-filter: blur(20px);">
+        <div>
+          <h2 class="section-title" style="text-align: left; font-size: 2.5rem; margin-bottom: 30px;">Reserve Your <span class="neon-text-cyan">Moment</span></h2>
+          <p style="color: var(--text-gray); margin-bottom: 30px;">Join the elite list of clients who trust E.M Beauty Lounge with their style.</p>
+          <ul class="footer-links">
+            <li style="display: flex; gap: 15px; align-items: center; margin-bottom: 20px; color: white;"><i class="fa-solid fa-phone" style="color: var(--neon-cyan);"></i> +1 (234) 567-890</li>
+            <li style="display: flex; gap: 15px; align-items: center; margin-bottom: 20px; color: white;"><i class="fa-solid fa-location-dot" style="color: var(--neon-pink);"></i> 123 Neon Avenue, Style City</li>
+          </ul>
+        </div>
+        <form>
+          <div style="margin-bottom: 20px;">
+            <input type="text" placeholder="Full Name" style="width: 100%; padding: 18px; background: rgba(30, 30, 30, 0.5); border: 1px solid #333; color: white; border-radius: 12px; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--neon-pink)'">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <input type="email" placeholder="Email Address" style="width: 100%; padding: 18px; background: rgba(30, 30, 30, 0.5); border: 1px solid #333; color: white; border-radius: 12px; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--neon-cyan)'">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <select style="width: 100%; padding: 18px; background: rgba(30, 30, 30, 0.5); border: 1px solid #333; color: white; border-radius: 12px; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--neon-purple)'">
+              <option value="">Choose your art</option>
+              <option value="styling">Hair Styling</option>
+              <option value="haircut">Precision Cut</option>
+            </select>
+          </div>
+          <button type="submit" class="cta-button" style="width: 100%;">REQUEST APPOINTMENT</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid reveal">
+        <div>
+          <a href="#" class="footer-logo">E.M <span class="neon-text-pink">BEAUTY</span></a>
+          <p style="color: var(--text-gray); margin-bottom: 30px; max-width: 300px;">Where style meets neon excellence. The ultimate destination for modern elegance.</p>
+          <div class="social-links">
+            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Hair Styling</a></li>
+            <li><a href="#">Cut & Beard</a></li>
+            <li><a href="#">Skin Rituals</a></li>
+            <li><a href="#">Makeup Art</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul class="footer-links" style="color: var(--text-gray); font-size: 0.9rem;">
+            <li>Mon - Fri: 9am - 8pm</li>
+            <li>Sat: 10am - 6pm</li>
+            <li>Sun: Private Sessions</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom reveal">
+        <p>&copy; 2026 E.M Beauty Lounge. All rights reserved. | <a href="#" style="color: #444;">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
