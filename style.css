@@ -150,8 +150,33 @@ img {
 }
 
 .nav-links a:hover {
-  color: var(--neon-cyan);
-  text-shadow: 0 0 10px var(--neon-cyan);
+  color: var(--text-white);
+  text-shadow: 
+    0 0 5px var(--neon-pink),
+    0 0 10px var(--neon-cyan),
+    0 0 15px var(--neon-purple);
+}
+
+.nav-cta {
+  background: linear-gradient(45deg, var(--neon-pink), var(--neon-purple), var(--neon-cyan));
+  padding: 10px 25px;
+  border-radius: 50px;
+  color: white !important;
+  font-weight: 600;
+  transition: var(--transition-slow);
+  animation: pulse 2s infinite;
+  text-shadow: none !important;
+}
+
+.nav-cta:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px var(--neon-purple);
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 10px rgba(157, 0, 255, 0.4); }
+  50% { transform: scale(1.05); box-shadow: 0 0 25px rgba(157, 0, 255, 0.8); }
+  100% { transform: scale(1); box-shadow: 0 0 10px rgba(157, 0, 255, 0.4); }
 }
 
 /* --- Hero Section --- */
@@ -196,18 +221,28 @@ img {
 }
 
 .hero h1 {
-  font-size: 6rem;
+  font-size: 5.5rem;
+  font-weight: 800;
   margin-bottom: 20px;
   line-height: 1;
-  animation: flicker 5s infinite alternate;
+  text-transform: uppercase;
+  letter-spacing: 12px;
+  animation: flicker 3s infinite;
+  text-shadow: 
+    0 0 10px var(--neon-pink),
+    0 0 20px var(--neon-pink),
+    0 0 30px var(--neon-purple),
+    0 0 40px var(--neon-cyan);
 }
 
 .hero p {
   font-size: 1.8rem;
-  color: var(--text-gray);
+  color: var(--text-white);
   margin-bottom: 40px;
-  font-weight: 300;
-  letter-spacing: 5px;
+  letter-spacing: 4px;
+  text-shadow: 
+    0 0 5px var(--neon-cyan),
+    0 0 10px var(--neon-purple);
 }
 
 .cta-button {
@@ -300,9 +335,30 @@ img {
 }
 
 .service-card:hover {
-  border-color: var(--neon-cyan);
-  transform: translateY(-15px);
-  box-shadow: 0 20px 50px rgba(0, 255, 255, 0.2);
+  transform: translateY(-15px) scale(1.02);
+  border-color: transparent;
+  box-shadow: 
+    0 0 30px rgba(255, 60, 172, 0.3),
+    inset 0 0 15px rgba(0, 255, 255, 0.3);
+  background: rgba(20, 20, 20, 0.8);
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, var(--neon-pink), var(--neon-purple), var(--neon-cyan));
+  z-index: -1;
+  border-radius: 26px;
+  opacity: 0;
+  transition: var(--transition-slow);
+}
+
+.service-card:hover::after {
+  opacity: 1;
 }
 
 /* --- Features Section --- */
@@ -350,8 +406,8 @@ img {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
 }
 
 .gallery-item {

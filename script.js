@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');
-      if (targetId === '#') return;
+      if (targetId === '#' || !targetId.startsWith('#')) return;
       
       e.preventDefault();
       const targetElement = document.querySelector(targetId);
@@ -51,4 +51,28 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // Appointment Form Submission Handler
+  const appointmentForm = document.getElementById('appointmentForm');
+  const formSuccess = document.getElementById('formSuccess');
+  const userNameInput = document.getElementById('userName');
+  const displayUserName = document.getElementById('displayUserName');
+
+  if (appointmentForm && formSuccess) {
+    appointmentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      // Personalize the success message
+      const name = userNameInput ? userNameInput.value : 'there';
+      if (displayUserName) displayUserName.textContent = name;
+      
+      // Hide form and show success message with animation
+      appointmentForm.style.opacity = '0';
+      setTimeout(() => {
+        appointmentForm.style.display = 'none';
+        formSuccess.style.display = 'flex';
+        formSuccess.style.animation = 'reveal 0.8s forwards';
+      }, 300);
+    });
+  }
 });
