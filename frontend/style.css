@@ -78,20 +78,20 @@ img {
 
 .neon-text-pink {
   color: var(--neon-pink);
-  text-shadow: 0 0 1px var(--neon-pink), 0 0 15px rgba(255, 60, 172, 0.5);
+  text-shadow: 0 0 1px var(--neon-pink), 0 0 10px rgba(255, 60, 172, 0.5);
 }
 
 .neon-text-cyan {
   color: var(--neon-cyan);
-  text-shadow: 0 0 1px var(--neon-cyan), 0 0 15px rgba(0, 255, 255, 0.5);
+  text-shadow: 0 0 1px var(--neon-cyan), 0 0 10px rgba(0, 255, 255, 0.5);
 }
 
 .glass-card {
   background: var(--card-bg);
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   border: 1px solid var(--glass-border);
-  box-shadow: 0 2px 32px 0 rgba(0, 0, 0, 0.8);
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.8);
 }
 
 /* --- Reveal Animations --- */
@@ -140,7 +140,7 @@ img {
 
 .nav-logo:hover img {
   transform: scale(1.05);
-  filter: drop-shadow(0 0 10px var(--neon-pink));
+  filter: drop-shadow(0 0 5px var(--neon-pink));
 }
 
 .nav-links {
@@ -159,9 +159,9 @@ img {
 .nav-links a.active-link {
   color: var(--text-white);
   text-shadow: 
-    0 0 5px var(--neon-pink),
-    0 0 10px var(--neon-cyan),
-    0 0 15px var(--neon-purple);
+    0 0 2px var(--neon-pink),
+    0 0 5px var(--neon-cyan),
+    0 0 5px var(--neon-purple);
 }
 
 .nav-cta {
@@ -176,20 +176,20 @@ img {
 }
 
 .nav-cta.active-cta {
-  box-shadow: 0 0 25px var(--neon-purple);
+  box-shadow: 0 0 15px var(--neon-purple);
   transform: scale(1.05);
   animation: none;
 }
 
 .nav-cta:hover {
   transform: scale(1.1);
-  box-shadow: 0 0 25px var(--neon-purple);
+  box-shadow: 0 0 15px var(--neon-purple);
 }
 
 @keyframes pulse {
-  0% { transform: scale(1); box-shadow: 0 0 10px rgba(157, 0, 255, 0.4); }
-  50% { transform: scale(1.05); box-shadow: 0 0 25px rgba(157, 0, 255, 0.8); }
-  100% { transform: scale(1); box-shadow: 0 0 10px rgba(157, 0, 255, 0.4); }
+  0% { transform: scale(1); box-shadow: 0 0 5px rgba(157, 0, 255, 0.4); }
+  50% { transform: scale(1.05); box-shadow: 0 0 15px rgba(157, 0, 255, 0.8); }
+  100% { transform: scale(1); box-shadow: 0 0 5px rgba(157, 0, 255, 0.4); }
 }
 
 /* --- Hero Section --- */
@@ -242,10 +242,10 @@ img {
   letter-spacing: 12px;
   animation: flicker 3s infinite;
   text-shadow: 
+    0 0 5px var(--neon-pink),
     0 0 10px var(--neon-pink),
-    0 0 20px var(--neon-pink),
-    0 0 30px var(--neon-purple),
-    0 0 40px var(--neon-cyan);
+    0 0 20px var(--neon-purple),
+    0 0 30px var(--neon-cyan);
 }
 
 .hero p {
@@ -254,8 +254,8 @@ img {
   margin-bottom: 40px;
   letter-spacing: 4px;
   text-shadow: 
-    0 0 5px var(--neon-cyan),
-    0 0 10px var(--neon-purple);
+    0 0 2px var(--neon-cyan),
+    0 0 5px var(--neon-purple);
 }
 
 .cta-button {
@@ -269,7 +269,7 @@ img {
   color: white;
   text-transform: uppercase;
   letter-spacing: 2px;
-  box-shadow: 0 0 20px rgba(157, 0, 255, 0.3);
+  box-shadow: 0 0 10px rgba(157, 0, 255, 0.3);
   transition: var(--transition-slow);
   position: relative;
   overflow: hidden;
@@ -292,7 +292,7 @@ img {
 
 .cta-button:hover {
   transform: scale(1.05) translateY(-3px);
-  box-shadow: 0 10px 40px rgba(0, 255, 255, 0.5);
+  box-shadow: 0 5px 20px rgba(0, 255, 255, 0.5);
 }
 
 /* --- Services Section --- */
@@ -543,7 +543,7 @@ img {
 .social-links a:hover {
   background: var(--neon-purple);
   transform: translateY(-5px);
-  box-shadow: 0 5px 15px var(--neon-purple);
+  box-shadow: 0 2px 5px var(--neon-purple);
 }
 
 .footer-bottom {
@@ -567,17 +567,17 @@ img {
 
 @keyframes pulse-red {
   0% { transform: scale(1); opacity: 0.5; box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
-  100% { transform: scale(1.2); opacity: 1; box-shadow: 0 0 10px 5px rgba(255, 0, 0, 0); }
+  100% { transform: scale(1.2); opacity: 1; box-shadow: 0 0 5px 2px rgba(255, 0, 0, 0); }
 }
 
 #startRecording:hover {
   background: rgba(255, 45, 149, 0.1) !important;
-  box-shadow: 0 0 10px var(--neon-pink);
+  box-shadow: 0 0 5px var(--neon-pink);
 }
 
 #stopRecording:hover {
   background: rgba(186, 0, 0, 0.1) !important;
-  box-shadow: 0 0 10px #ff0000;
+  box-shadow: 0 0 5px #ff0000;
 }
 
 #audioPlayback::-webkit-media-controls-panel {
