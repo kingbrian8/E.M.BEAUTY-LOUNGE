@@ -14,8 +14,8 @@
   --font-body: 'Inter', sans-serif;
 
   /* Spacing */
-  --section-padding: 50px 20px;
-  --container-max-width: 120px;
+  --section-padding: 100px 200px;
+  --container-max-width: 1200px;
 
   /* Transitions */
   --transition-fast: 0.3s ease;
