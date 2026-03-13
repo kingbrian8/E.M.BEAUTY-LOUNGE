@@ -36,18 +36,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Smooth Scroll for Anchor Links
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  // Smooth Scroll for Anchor Links (Multi-page aware)
+  document.querySelectorAll('a[href*="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
-      const targetId = this.getAttribute('href');
-      if (targetId === '#' || !targetId.startsWith('#')) return;
+      const href = this.getAttribute('href');
       
-      e.preventDefault();
-      const targetElement = document.querySelector(targetId);
-      if (targetElement) {
-        targetElement.scrollIntoView({
-          behavior: 'smooth'
-        });
+      // If it's a cross-page link with a hash (e.g., gallery.html#contact), let it refresh
+      if (href.includes('.html') && !window.location.pathname.endsWith(href.split('#')[0])) {
+          return;
+      }
+
+      if (href.startsWith('#')) {
+        const targetId = href;
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
       }
     });
   });

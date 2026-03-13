@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | E.M Beauty Lounge</title>
+  <meta name="description" content="Visual inspiration from E.M Beauty Lounge. Browse our gallery of stunning hair styles and modern salon aesthetics.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.jpg" alt="E.M Beauty Lounge">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active-link">Gallery</a></li>
+        <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Content Section -->
+  <section id="gallery-hero" class="hero" style="min-height: 40vh; height: auto; padding: 150px 20px 80px;">
+    <div class="hero-content">
+      <h1 class="reveal active">Visual <span class="neon-text-cyan">Inspiration</span></h1>
+      <p class="reveal active" style="transition-delay: 0.2s;">Artistry in Every Detail.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery-content" class="gallery section">
+    <div class="container">
+      <div class="gallery-grid">
+        <div class="gallery-item reveal active"><img src="assets/gallery_hair_1.png" alt="Inspiration 1"></div>
+        <div class="gallery-item reveal active" style="transition-delay: 0.1s;"><img src="assets/service_hair_styling.png" alt="Inspiration 2"></div>
+        <div class="gallery-item reveal active" style="transition-delay: 0.2s;"><img src="assets/service_haircuts.png" alt="Inspiration 3"></div>
+        <div class="gallery-item reveal active" style="transition-delay: 0.3s;"><img src="assets/service_beauty.png" alt="Inspiration 4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;">
+        <div class="footer-col reveal active">
+          <a href="index.html" class="footer-logo" style="display: block; margin-bottom: 20px;">
+            <img src="assets/logo.jpg" alt="Logo" style="height: 40px; mix-blend-mode: screen; filter: brightness(1.1) contrast(1.5);">
+          </a>
+          <p style="color: var(--text-gray); font-size: 0.9rem; line-height: 1.6;">Where style meets neon excellence. The ultimate destination for modern elegance.</p>
+        </div>
+        <div class="footer-col reveal active" style="transition-delay: 0.1s;">
+          <h4 style="color: var(--neon-cyan); margin-bottom: 20px; font-weight: 700;">Services</h4>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 10px;"><a href="services.html" style="color: var(--text-gray); text-decoration: none;">Hair Styling</a></li>
+            <li style="margin-bottom: 10px;"><a href="services.html" style="color: var(--text-gray); text-decoration: none;">Precision Cuts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal active" style="transition-delay: 0.2s;">
+          <h4 style="color: var(--neon-purple); margin-bottom: 20px; font-weight: 700;">Experience</h4>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 10px;"><a href="experience.html" style="color: var(--text-gray); text-decoration: none;">The Elite</a></li>
+            <li style="margin-bottom: 10px;"><a href="gallery.html" style="color: var(--text-gray); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal active" style="transition-delay: 0.3s;">
+          <h4 style="color: var(--neon-pink); margin-bottom: 20px; font-weight: 700;">Status</h4>
+          <p style="color: var(--neon-cyan); font-weight: 700; text-shadow: 0 0 10px var(--neon-cyan);">OPEN 24/7</p>
+          <p style="color: var(--text-gray); font-size: 0.8rem; margin-top: 10px;">Always ready for your elite style transformation.</p>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 60px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+        <p style="color: var(--text-gray); font-size: 0.8rem;">&copy; 2026 E.M Beauty Lounge. Designed for Excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
