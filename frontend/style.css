@@ -78,12 +78,12 @@ img {
 
 .neon-text-pink {
   color: var(--neon-pink);
-  text-shadow: 0 0 5px var(--neon-pink), 0 0 15px rgba(255, 60, 172, 0.5);
+  text-shadow: 0 0 1px var(--neon-pink), 0 0 15px rgba(255, 60, 172, 0.5);
 }
 
 .neon-text-cyan {
   color: var(--neon-cyan);
-  text-shadow: 0 0 5px var(--neon-cyan), 0 0 15px rgba(0, 255, 255, 0.5);
+  text-shadow: 0 0 1px var(--neon-cyan), 0 0 15px rgba(0, 255, 255, 0.5);
 }
 
 .glass-card {
@@ -91,7 +91,7 @@ img {
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
   border: 1px solid var(--glass-border);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+  box-shadow: 0 2px 32px 0 rgba(0, 0, 0, 0.8);
 }
 
 /* --- Reveal Animations --- */
